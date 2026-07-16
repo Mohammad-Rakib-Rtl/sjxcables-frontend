@@ -1,0 +1,2 @@
+import site from '@/public/mock/site.json';import products from '@/public/mock/products.json';import content from '@/public/mock/content.json';
+export const getSite=()=>site;export const getProducts=()=>products.products;export const getCategories=()=>products.categories;export const getProduct=(slug:string)=>products.products.find(p=>p.slug===slug);export const getCategory=(slug:string)=>products.categories.find(c=>c.slug===slug);export const getContent=()=>content;export const getNews=(slug:string)=>content.news.find(n=>n.slug===slug);

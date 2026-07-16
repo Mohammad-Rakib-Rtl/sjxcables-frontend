@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--background:0 0% 100%;--foreground:222 47% 11%;--border:214 32% 91%;--brand:212 78% 23%;--brand-dark:222 47% 11%;--accent:24 95% 53%}*{box-sizing:border-box}html{scroll-behavior:smooth}body{color:hsl(var(--foreground));background:hsl(var(--background))}img{max-width:100%;height:auto}.industrial-grid{background-image:linear-gradient(rgba(15,23,42,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.04) 1px,transparent 1px);background-size:32px 32px}
