@@ -1,0 +1,1 @@
+import {PageBanner} from '@/components/common/page-banner';import {Container} from '@/components/common/container';export default function Page(){return <main><PageBanner title="Downloads" subtitle="Datasheets, drawings and company documents."/><Container className="py-16"><div className="rounded-2xl border p-8">API-ready downloads list placeholder.</div></Container></main>}

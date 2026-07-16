@@ -1,0 +1,1 @@
+import {PageBanner} from '@/components/common/page-banner';import {Container} from '@/components/common/container';export default function Page(){return <main><PageBanner title="Privacy Policy"/><Container className="prose prose-slate py-16"><p>This template stores no production user data by default. Connect compliant backend services before deployment.</p></Container></main>}
